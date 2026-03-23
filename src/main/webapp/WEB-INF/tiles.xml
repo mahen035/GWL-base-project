@@ -1,0 +1,3 @@
+<tiles-definitions>
+<definition name="base.layout" template="/layout.jsp"/>
+</tiles-definitions>

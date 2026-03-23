@@ -1,0 +1,6 @@
+<beans xmlns="http://www.springframework.org/schema/beans">
+<bean id="loginService" class="com.loan.service.LoginServiceImpl"/>
+<bean id="loginAction" class="com.loan.action.LoginAction">
+<property name="loginService" ref="loginService"/>
+</bean>
+</beans>
